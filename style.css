@@ -1,0 +1,60 @@
+div
+    {font-family:'Times New Roman', Times, serif,sans-serif;
+      margin:2%;}
+    
+    div {box-sizing:border-box;
+      border-radius:10px;
+      padding:2%;
+      margin:0 0 2%;
+      text-align:center;
+      min-height:200px;
+      color: #ffc5ba;
+      font-weight:bolder;
+      font-size:xx-large;}
+
+     #main {background-color:#fe7295;}
+
+body
+  {background-color: #ffe0e8;}
+
+b
+  {color:ff9286;}
+
+h1
+  {color:}
+
+ul {
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: #ffc5ba;}
+
+li {
+float: left;
+border-right:1px solid #ffc5ba;
+}
+li:last-child {
+border-right: none;
+}
+li a {
+display: block;
+color: white;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+li a:hover:not(.active) {
+background-color: #ffc5ba;
+}
+
+.active {
+background-color: #fe7295;
+}
+
+<ul>
+<li><a class="active" href="index.html">main</a></li>
+<li><a href="Sketch.html">Sketches</a></li>
+<li><a href="process.html">Process</a></li>
+</ul>
